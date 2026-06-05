@@ -1,0 +1,17 @@
+{
+  "name": "mini-lua-interprete",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "java -jar antlr-4.13.1-complete.jar -Dlanguage=JavaScript -visitor -no-listener MiniLua.g4",
+    "start": "node index.js",
+    "start:1": "node index.js input1.txt",
+    "start:2": "node index.js input2.txt",
+    "start:3": "node index.js input3.txt",
+    "start:error": "node index.js input_error.txt"
+  },
+  "dependencies": {
+    "antlr4": "^4.13.1"
+  }
+}

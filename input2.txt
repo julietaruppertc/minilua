@@ -1,0 +1,6 @@
+a = 5;
+b = 2;
+resultado = a + b * 3;
+print(resultado);
+resultado = (a + b) * 3;
+print(resultado);
